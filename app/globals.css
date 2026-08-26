@@ -544,3 +544,44 @@ footer .brand::after { content: '쿡튜브'; font-size: 17px; font-weight: 800; 
   .brand-pan { left: 4px; top: 11px; }
   .brand-play { left: 22px; top: 15px; }
 }
+
+/* 레퍼런스형 뒤집개 실루엣: 슬롯이 있는 흰색 헤드와 대각선 손잡이. */
+.brand-play { display: none; }
+.brand-pan {
+  left: 4px;
+  top: 2px;
+  z-index: 1;
+  width: 22px;
+  height: 25px;
+  border: 0;
+  border-radius: 48% 54% 42% 38%;
+  background: #ffffff;
+  box-shadow: none;
+  transform: rotate(-39deg);
+}
+.brand-pan::before {
+  right: -14px;
+  top: 20px;
+  width: 20px;
+  height: 6px;
+  border: 0;
+  border-radius: 0 5px 5px 0;
+  background: #ffffff;
+  transform: rotate(2deg);
+}
+.brand-pan::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 5px;
+  width: 3px;
+  height: 15px;
+  border-radius: 999px;
+  background: var(--teal);
+  box-shadow: 7px 0 0 var(--teal), 14px 0 0 var(--teal);
+  transform: rotate(4deg);
+}
+
+@media (max-width: 650px) {
+  .brand-pan { left: 3px; top: 2px; }
+}
