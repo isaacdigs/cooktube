@@ -408,3 +408,84 @@ footer .brand::after { content: '쿡튜브'; font-size: 17px; font-weight: 800; 
   .brand > span:last-child::after { font-size: 21px; }
   footer .brand::after { font-size: 16px; }
 }
+
+/* 앱 아이콘형 브랜드 심볼: 팬의 외곽선 대신 색면과 기하학적 플레이 모티프를 사용한다. */
+.brand-mark {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #292f36 0%, #3f4aa2 42%, #7547d7 68%, #ff6b6b 100%);
+  box-shadow: 0 4px 10px rgba(41, 47, 54, .18);
+}
+.brand-mark::before {
+  content: '';
+  position: absolute;
+  right: -8px;
+  bottom: -12px;
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, rgba(78,205,196,.95), rgba(78,205,196,.12));
+  transform: rotate(25deg);
+}
+.brand-pan {
+  left: 5px;
+  top: 11px;
+  z-index: 1;
+  width: 23px;
+  height: 13px;
+  border: 3px solid #ffffff;
+  border-radius: 7px 7px 10px 10px;
+  background: transparent;
+  box-shadow: none;
+  transform: rotate(-12deg);
+}
+.brand-pan::before {
+  right: -10px;
+  top: 2px;
+  width: 9px;
+  height: 4px;
+  border: 0;
+  border-radius: 0 6px 6px 0;
+  background: #ffffff;
+}
+.brand-pan::after {
+  left: 4px;
+  top: -7px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #4ecdc4;
+  box-shadow: 8px -3px 0 #ff6b6b;
+}
+.brand-play {
+  left: 12px;
+  top: 10px;
+  z-index: 2;
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 4px;
+  background: #ff6b6b;
+  box-shadow: 0 2px 4px rgba(41,47,54,.18);
+}
+.brand-play::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 0;
+  margin: 2px 0 0 4px;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: 6px solid #ffffff;
+}
+
+@media (max-width: 650px) {
+  .brand-mark { width: 32px; height: 32px; flex-basis: 32px; border-radius: 9px; }
+  .brand-pan { left: 4px; top: 10px; }
+  .brand-play { left: 11px; top: 9px; }
+}
