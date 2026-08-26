@@ -489,3 +489,58 @@ footer .brand::after { content: '쿡튜브'; font-size: 17px; font-weight: 800; 
   .brand-pan { left: 4px; top: 10px; }
   .brand-play { left: 11px; top: 9px; }
 }
+
+/* 최종 심볼: 단색 배경 위에 팬과 오른쪽 아래에서 올라오는 뒤집개. */
+.brand-mark {
+  background: var(--teal);
+  box-shadow: 0 4px 10px rgba(41, 47, 54, .14);
+}
+.brand-mark::before { display: none; }
+.brand-pan {
+  left: 5px;
+  top: 12px;
+  width: 22px;
+  height: 12px;
+  border: 3px solid #ffffff;
+  border-radius: 3px 3px 10px 10px;
+  background: transparent;
+  transform: rotate(-8deg);
+}
+.brand-pan::before {
+  right: -10px;
+  top: 2px;
+  width: 9px;
+  height: 4px;
+  border: 0;
+  border-radius: 0 6px 6px 0;
+  background: #ffffff;
+}
+.brand-pan::after { display: none; }
+.brand-play {
+  left: 23px;
+  top: 16px;
+  width: 4px;
+  height: 14px;
+  border: 0;
+  border-radius: 4px;
+  background: #ffffff;
+  box-shadow: none;
+  transform: rotate(-34deg);
+}
+.brand-play::after {
+  content: '';
+  position: absolute;
+  left: -4px;
+  top: -6px;
+  width: 12px;
+  height: 7px;
+  margin: 0;
+  border: 0;
+  border-radius: 2px 2px 5px 5px;
+  background: #ffffff;
+}
+
+@media (max-width: 650px) {
+  .brand-pan { left: 4px; top: 11px; }
+  .brand-play { left: 22px; top: 15px; }
+}
