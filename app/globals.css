@@ -585,3 +585,50 @@ footer .brand::after { content: '쿡튜브'; font-size: 17px; font-weight: 800; 
 @media (max-width: 650px) {
   .brand-pan { left: 3px; top: 2px; }
 }
+
+/* 실루엣 보정: 머리와 손잡이를 분리해 아이콘 안에서 뒤집개가 온전히 보이게 한다. */
+.brand-mark::before { display: none; }
+.brand-mark::after {
+  content: '';
+  position: absolute;
+  left: 23px;
+  top: 19px;
+  z-index: 0;
+  width: 5px;
+  height: 19px;
+  border-radius: 999px;
+  background: #ffffff;
+  transform: rotate(-38deg);
+  transform-origin: top center;
+}
+.brand-pan {
+  left: 4px;
+  top: 3px;
+  z-index: 1;
+  width: 22px;
+  height: 21px;
+  border: 0;
+  border-radius: 0;
+  background: #ffffff;
+  transform: rotate(-38deg);
+  clip-path: polygon(34% 0, 72% 4%, 94% 20%, 100% 52%, 90% 76%, 68% 93%, 35% 100%, 12% 88%, 0 59%, 4% 28%);
+}
+.brand-pan::before { display: none; }
+.brand-pan::after {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 3px;
+  width: 3px;
+  height: 15px;
+  border-radius: 999px;
+  background: var(--teal);
+  box-shadow: 7px -2px 0 var(--teal), 14px 0 0 var(--teal);
+  transform: rotate(3deg);
+}
+.brand-play { display: none; }
+
+@media (max-width: 650px) {
+  .brand-mark::after { left: 22px; top: 18px; }
+  .brand-pan { left: 3px; top: 3px; }
+}
